@@ -1801,3 +1801,13 @@ button.machine-summary-card { text-align:left; font:inherit; cursor:pointer; }
 .machine-part-history { margin-top:16px; }
 .machine-part-history summary { cursor:pointer; font-weight:700; margin-bottom:8px; }
 .machines-muted { color:var(--color-text-muted); }
+
+/* Tick / back buttons on Kanban cards (move without dragging) */
+.task-step-buttons { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 10px; }
+.task-step-buttons button { min-height: 32px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.task-step-back { width: 32px; padding: 0; border: 1px solid #cbd5e1; background: #fff; color: #475569; font-size: 18px !important; line-height: 1; }
+.task-step-back:hover:not(:disabled) { background: #f1f5f9; }
+.task-step-next { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px 4px 6px; border: 1px solid #16a34a; background: #f0fdf4; color: #15803d; }
+.task-step-next:hover:not(:disabled) { background: #16a34a; color: #fff; }
+.task-step-tick { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; border: 2px solid currentColor; font-size: 12px; line-height: 1; }
+.task-step-buttons button:disabled { opacity: .55; cursor: wait; }
